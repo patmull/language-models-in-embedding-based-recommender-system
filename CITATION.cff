@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below (preferred-citation)."
+title: "Language models in embedding-based recommender system"
+type: software
+authors:
+  - family-names: Müller
+    given-names: Patrik
+  - family-names: Walek
+    given-names: Bogdan
+  - family-names: Farana
+    given-names: Radim
+repository-code: "https://github.com/patmull/language-models-in-embedding-based-recommender-system"
+keywords:
+  - recommender-systems
+  - zero-shot
+  - cold-start
+  - sentence-embeddings
+  - news-recommendation
+  - multilingual
+  - czech
+  - mteb
+preferred-citation:
+  type: article
+  title: "Encoder Language Models for Zero-Shot Recommender Systems: Cross-Domain and Cross-Lingual Evaluation"
+  authors:
+    - family-names: Müller
+      given-names: Patrik
+    - family-names: Walek
+      given-names: Bogdan
+    - family-names: Farana
+      given-names: Radim
+  journal: Computers
+  publisher:
+    name: MDPI
+  volume: 15
+  issue: 9
+  start: 639
+  year: 2026
+  doi: 10.3390/computers15090639
+  url: "https://doi.org/10.3390/computers15090639"
